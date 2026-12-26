@@ -116,3 +116,8 @@ La compatibilité varie d'une version à l'autre.
 [cept]: https://www.radio-collectif.fr/pmr446-a-1-w-leurope-accelere/
 [ref66]: https://www.ref66.fr/2026/09/06/radio-a-la-chasse-une-nouvelle-liberte-mais-pas-sans-regles/
 [anfr]: https://www.anfr.fr/gerer/radioamateurs/les-certificats
+
+## Licence
+
+Texte de ce dépôt sous licence [CC BY 4.0](LICENSE), par valorisa.
+Les contenus des sources citées restent à leurs auteurs.
